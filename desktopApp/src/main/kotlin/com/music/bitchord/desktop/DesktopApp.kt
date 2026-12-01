@@ -3075,6 +3075,8 @@ fun BitChordDesktopApp() {
                             onPlayPause = ::togglePlayPauseFromUser,
                             onNext = ::playNext,
                             onPrevious = ::playPrevious,
+                            previousRestarts = { playback.positionMs > BACK_RESTARTS_AFTER_MS || !liveQueue.hasPrevious },
+                            currentPlaybackSong = { liveQueue.songs.getOrNull(liveQueue.index) },
                             onBlockedControl = {
                                 DesktopPlayerHost.showMessage("Only the party host can change playback")
                             },

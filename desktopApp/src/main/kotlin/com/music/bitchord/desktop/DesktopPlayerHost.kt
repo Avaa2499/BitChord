@@ -187,6 +187,10 @@ internal object DesktopPlayerSettings : PlayerSettingsSource {
     override val canvasOverCellular = MutableStateFlow(true)
     override val fullBleedArtwork = MutableStateFlow(false)
     override val hideSongStatus = MutableStateFlow(false)
+    override val showTotalDuration = MutableStateFlow(false)
+    override val hideLyricsPreview = MutableStateFlow(false)
+    override val disableSpotifyCanvas = MutableStateFlow(false)
+    override val showBestPart = MutableStateFlow(true)
     override val showQueueHistory = MutableStateFlow(true)
     override val hideVolumeBar = MutableStateFlow(false)
     // A desktop never swaps to a watch's cap — there is no watch.
